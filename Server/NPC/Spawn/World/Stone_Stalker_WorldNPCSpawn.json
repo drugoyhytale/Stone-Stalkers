@@ -1,0 +1,27 @@
+{
+  "Environments": [
+    "Env_Zone1_Plains",
+    "Env_Zone1_Forests",
+    "Env_Zone1_Mountains",
+    "Env_Zone1_Autumn",
+    "Env_Zone1_Swamps",
+    "Env_Zone1_Azure"
+  ],
+  "NPCs": [
+    {
+      "Weight": 20,
+      "SpawnBlockSet": "Grass",
+      "Id": "Stone_Stalker",
+      "Flock": {
+        "Size": [
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "DayTimeRange": [
+    0,
+    24
+  ]
+}

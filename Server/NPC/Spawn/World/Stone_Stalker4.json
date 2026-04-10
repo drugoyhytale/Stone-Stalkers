@@ -1,0 +1,25 @@
+{
+  "Environments": [
+    "Env_Zone4_Wastes",
+    "Env_Zone4_Shores",
+    "Env_Zone4_Volcanoes",
+    "Env_Zone4_Forests"
+  ],
+  "NPCs": [
+    {
+      "Weight": 20,
+      "SpawnBlockSet": "Grass",
+      "Id": "Stone_Stalker4",
+      "Flock": {
+        "Size": [
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "DayTimeRange": [
+    0,
+    24
+  ]
+}

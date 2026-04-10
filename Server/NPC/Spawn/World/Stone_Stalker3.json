@@ -1,0 +1,25 @@
+{
+  "Environments": [
+    "Env_Zone3_Tundra",
+    "Env_Zone3_Forests",
+    "Env_Zone3_Mountains",
+    "Env_Zone3_Glacial"
+  ],
+  "NPCs": [
+    {
+      "Weight": 20,
+      "SpawnBlockSet": "Grass",
+      "Id": "Stone_Stalker3",
+      "Flock": {
+        "Size": [
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "DayTimeRange": [
+    0,
+    24
+  ]
+}
